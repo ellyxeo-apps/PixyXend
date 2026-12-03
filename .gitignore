@@ -1,0 +1,7 @@
+# Local state (created on first run)
+settings.ini
+logs/
+*.lnk
+__pycache__/
+*.pyc
+*.pixyxend-part

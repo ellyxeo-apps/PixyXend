@@ -1,0 +1,40 @@
+PixyXend — archivos entre esta PC y el teléfono (Pixybay › Envío)
+=================================================================
+
+Arranca solo al iniciar Windows y queda en la bandeja (junto al reloj).
+Abrirlo a mano: "PixyXend.lnk" o "Abrir PixyXend.bat". Cerrar la ventana NO
+lo detiene; para salir: clic derecho en el icono de la bandeja › Salir.
+"Iniciar con Windows" se activa/desactiva en el menú ⋯ o en la bandeja.
+
+Conexión
+1. En el teléfono activa el hotspot (zona Wi-Fi).
+2. Conecta esta PC a ese Wi-Fi. PixyXend se conecta solo (puerto 47821).
+   No hay que escribir IPs, emparejar ni abrir el firewall.
+   En el teléfono, Envío queda activo en segundo plano (notificación "Envío listo")
+   y también arranca al encender el teléfono.
+
+Del teléfono a la PC
+- Pixybay › menú › Herramientas › Envío: elige archivos/carpetas (o
+  "Explorador del sistema") y toca Enviar. Puedes salir de la pantalla: sigue
+  enviando en segundo plano.
+- Llega a la carpeta Descargas de esta PC ("Cambiar…" elige otra).
+
+De la PC al teléfono
+- Botones "Archivos…" / "Carpeta…", arrastrar a la ventana, o en el Explorador:
+  clic derecho › Enviar a › Teléfono (PixyXend).
+- Llega a la carpeta Descargas (Download) del teléfono, con sus subcarpetas.
+- Si el teléfono no está conectado, se queda en cola y se envía al conectarse.
+
+Portapapeles (menú ⋯ o bandeja › "Sincronizar portapapeles", activado por defecto)
+- Lo que copies en la PC aparece en el portapapeles del teléfono, siempre.
+- Lo que copies en el teléfono llega a la PC automáticamente mientras Pixybay
+  está abierta. Con Pixybay cerrada: botón "Portapapeles → PC" de la
+  notificación de Envío, o el mosaico "Portapapeles a PC" de Ajustes rápidos
+  (Android no deja leer el portapapeles a apps en segundo plano).
+- Solo texto.
+
+Si un archivo ya existe se guarda como "nombre (1)". Se conserva la fecha.
+Puede estar abierto a la vez que PixyEraser (usan puertos distintos).
+
+Carpeta portátil: runtime\ (Python 3.10 + PySide6), app\ (programa),
+settings.ini (ajustes), logs\ (registro).
